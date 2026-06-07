@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPA & YouTube Training Program</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0b1220;
+color:white;
+}
+
+/* HERO */
+.hero{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(135deg,#0b1220,#1e293b);
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:900px;
+margin:auto;
+font-size:18px;
+color:#cbd5e1;
+line-height:1.7;
+}
+
+.top-text{
+color:#facc15;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+/* BUTTON */
+.wa-btn{
+display:inline-flex;
+align-items:center;
+gap:10px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+margin:10px;
+transition:0.3s;
+}
+
+.tg-btn{
+display:inline-flex;
+align-items:center;
+gap:10px;
+background:#0088cc;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+margin:10px;
+transition:0.3s;
+}
+
+.wa-btn:hover,.tg-btn:hover{
+transform:scale(1.05);
+}
+
+/* PRICE */
+.price{
+font-size:55px;
+color:#facc15;
+margin:20px 0;
+font-weight:bold;
+}
+
+/* TIMER */
+.timer{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin:20px 0;
+}
+
+.box{
+background:#1e293b;
+padding:15px;
+border-radius:12px;
+min-width:90px;
+}
+
+.box span{
+font-size:30px;
+font-weight:bold;
+display:block;
+}
+
+/* SECTION */
+.section{
+padding:60px 20px;
+background:#111827;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:#1f2937;
+padding:20px;
+border-radius:15px;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* COMMENTS */
+.comments{
+background:#f8fafc;
+color:#111;
+padding:60px 20px;
+}
+
+.comment{
+display:flex;
+gap:15px;
+align-items:flex-start;
+max-width:800px;
+margin:15px auto;
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.icon{
+width:45px;
+height:45px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:20px;
+}
+
+.wa-icon{background:#25D366;}
+.tg-icon{background:#0088cc;}
+
+/* SUPPORT BOX */
+.support{
+position:fixed;
+left:15px;
+bottom:15px;
+width:260px;
+background:#0f172a;
+border:1px solid #25D366;
+padding:15px;
+border-radius:15px;
+z-index:9999;
+}
+
+.support h3{
+background:#25D366;
+padding:10px;
+border-radius:10px;
+text-align:center;
+margin:0 0 10px 0;
+}
+
+.support p{
+font-size:13px;
+color:#cbd5e1;
+text-align:center;
+}
+
+.support a{
+display:block;
+text-align:center;
+margin-top:10px;
+background:#25D366;
+color:white;
+padding:12px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.support-number{
+text-align:center;
+margin-top:8px;
+color:#facc15;
+font-weight:bold;
+}
+
+/* FLOAT */
+.float{
+position:fixed;
+right:15px;
+bottom:15px;
+background:#25D366;
+padding:15px 20px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+z-index:9999;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+
+<div class="top-text">
+🔥 নতুনদের জন্য সীমিত সুযোগ | CPA & YouTube Training 🔥
+</div>
+
+<h1>CPA Affiliate Marketing & YouTube Training Program</h1>
+
+<p>
+ঘরে বসে অনলাইন স্কিল ডেভেলপমেন্ট শিখুন।
+CPA Affiliate Marketing + YouTube Channel Growth Step by Step Training।
+</p>
+
+<div class="price">৳300 Only</div>
+
+<!-- TIMER -->
+<div class="timer">
+<div class="box"><span id="d">00</span>Days</div>
+<div class="box"><span id="h">00</span>Hours</div>
+<div class="box"><span id="m">00</span>Min</div>
+<div class="box"><span id="s">00</span>Sec</div>
+</div>
+
+<!-- BUTTONS -->
+<a class="wa-btn"
+href="https://wa.me/8801842793958?text=আমি%20CPA%20Training%20নিতে%20চাই"
+target="_blank">
+<i class="fab fa-whatsapp"></i> WhatsApp: 01842793958
+</a>
+
+<a class="tg-btn"
+href="https://t.me/samrat1240"
+target="_blank">
+<i class="fab fa-telegram"></i> Telegram Join
+</a>
+
+</div>
+
+<!-- FEATURES -->
+<div class="section">
+
+<h2>আমাদের সার্ভিস</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<h3>Beginner Friendly Training</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<h3>YouTube Growth System</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4">
+<h3>CPA Affiliate System</h3>
+</div>
+
+</div>
+
+</div>
+
+<!-- COMMENTS -->
+<div class="comments">
+
+<h2 style="text-align:center;">💬 Community Feedback</h2>
+
+<div class="comment">
+<div class="icon wa-icon"><i class="fab fa-whatsapp"></i></div>
+<div>WhatsApp এ যোগাযোগ করেছি, খুব ভালো সাপোর্ট পাচ্ছি 👍</div>
+</div>
+
+<div class="comment">
+<div class="icon tg-icon"><i class="fab fa-telegram"></i></div>
+<div>Telegram গ্রুপে join করেছি 🔥</div>
+</div>
+
+<div class="comment">
+<div class="icon wa-icon"><i class="fab fa-whatsapp"></i></div>
+<div>Training শুরু করেছি, সহজভাবে শেখানো হচ্ছে 😊</div>
+</div>
+
+</div>
+
+<!-- SUPPORT BOX -->
+<div class="support">
+
+<h3>🟢 SUPPORT</h3>
+
+<p>যেকোনো সাহায্যের জন্য WhatsApp এ যোগাযোগ করুন</p>
+
+<a href="https://wa.me/8801842793958?text=আমি%20সাপোর্ট%20চাই"
+target="_blank">
+WhatsApp Support
+</a>
+
+<div class="support-number">
+📞 01842793958
+</div>
+
+</div>
+
+<!-- FLOAT BUTTON -->
+<a class="float"
+href="https://wa.me/8801842793958?text=Hello%20I%20need%20info"
+target="_blank">
+WhatsApp
+</a>
+
+<!-- TIMER SCRIPT -->
+<script>
+let end = new Date();
+end.setDate(end.getDate()+5);
+
+setInterval(()=>{
+let now = new Date().getTime();
+let distance = end - now;
+
+document.getElementById("d").innerText = Math.floor(distance/(1000*60*60*24));
+document.getElementById("h").innerText = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+document.getElementById("m").innerText = Math.floor((distance%(1000*60*60))/(1000*60));
+document.getElementById("s").innerText = Math.floor((distance%(1000*60))/1000);
+},1000);
+</script>
+
+</body>
+</html>
+
+
+<!-- EARNINGS SHOWCASE SECTION -->
+<section style="padding:70px 20px;background:#0f172a;color:white;">
+
+<h2 style="text-align:center;font-size:38px;margin-bottom:10px;">
+💰 Earnings Showcase (Educational Demo)
+</h2>
+
+<p style="text-align:center;color:#cbd5e1;max-width:800px;margin:auto;margin-bottom:40px;">
+CPA Affiliate Marketing, YouTube Monetization এবং Digital Marketing Training এর সম্ভাব্য ইনকাম উদাহরণ (শুধুমাত্র শেখার উদ্দেশ্যে প্রদর্শিত)
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1200px;margin:auto;">
+
+<!-- CARD 1 -->
+<div style="background:#1f2937;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.3);">
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900" style="width:100%;height:200px;object-fit:cover;">
+<div style="padding:20px;">
+<h3>CPA Affiliate Marketing</h3>
+<p style="color:#cbd5e1;">Click-based marketing system (demo example)</p>
+<div style="color:#facc15;font-size:22px;font-weight:bold;">$50 – $300</div>
+</div>
+</div>
+
+<!-- CARD 2 -->
+<div style="background:#1f2937;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.3);">
+<img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=900" style="width:100%;height:200px;object-fit:cover;">
+<div style="padding:20px;">
+<h3>YouTube Monetization</h3>
+<p style="color:#cbd5e1;">AdSense + views based revenue (demo)</p>
+<div style="color:#facc15;font-size:22px;font-weight:bold;">$20 – $500</div>
+</div>
+</div>
+
+<!-- CARD 3 -->
+<div style="background:#1f2937;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.3);">
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900" style="width:100%;height:200px;object-fit:cover;">
+<div style="padding:20px;">
+<h3>Affiliate Marketing System</h3>
+<p style="color:#cbd5e1;">Multi-platform earning strategy (demo)</p>
+<div style="color:#facc15;font-size:22px;font-weight:bold;">$100 – $700</div>
+</div>
+</div>
+
+</div>
+
+
+
+</section>
+
+<!-- DISCLAIMER -->
+<section style="padding:40px 20px;background:#111827;color:#cbd5e1;text-align:center;">
+
+<h3 style="color:white;">⚠️ Disclaimer</h3>
+
+<p style="max-width:900px;margin:auto;line-height:1.7;">
+এই আয়ের উদাহরণগুলো শুধুমাত্র শিক্ষামূলক এবং ট্রেনিং ডেমো হিসেবে দেখানো হয়েছে।
+বাস্তব আয় ব্যক্তির দক্ষতা, সময়, এবং কাজের উপর নির্ভর করে ভিন্ন হতে পারে।
+আমরা কোনো নির্দিষ্ট আয়ের গ্যারান্টি প্রদান করি না।
+</p>
+
+</section>
